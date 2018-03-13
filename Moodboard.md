@@ -1,1 +1,24 @@
-Welcome to the crankshaft wiki!
+Reference sites:
+http://thelabnyc.com/ - simplicity and content
+
+http://conill.com/ - like the simplicity. Not sure about the parallax thing
+
+http://www.daviselen.com/ - the way the work is displayed on the landing page
+
+http://www.wearesaatchi.com/
+
+## Classic & Retro
+* Crankshaft: automotive background, 1/2 lounge, 1/2 light tables, vintage signs, car distressed look, the feeling of being in a garage.
+* Mechanics, parts & service, workforce, distress bold outlines.
+* Poster, garage sense, red background, yellowed/off-white.
+* Drag race and dirt track, [Bonneville Speed Trials.com/](https://bonnevillespeedtrials.com/)
+
+## Design
+* Likes clevercreative.com, typography over images, clever work section.
+* Not too much animation, if consistent.
+* Stick to Google Fonts
+* Not perfectly centered or right down the middle (asymmetry)
+* artifactcoffee.com a fav (of vintage sites sent)
+* yes: full width
+
+_72 and Sunny_, _ratfink.com_, _juxapposed.com_

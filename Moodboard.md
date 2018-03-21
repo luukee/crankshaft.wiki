@@ -28,3 +28,6 @@ _72 and Sunny_, _ratfink.com_, _https://www.juxtapoz.com/_
 
 ###### The border on the below image for a distressed outer edge of the site.
 ![Distressed Edge](https://us.123rf.com/450wm/popcar/popcar1512/popcar151200028/50143097-stock-vector-vintage-garage-retro-poster.jpg?ver=6)
+
+###### Kevin, does this image's vintage style appeal to you?
+![You like?](https://i.pinimg.com/736x/7b/f6/b0/7bf6b0987a35027c1c59b481a599b8ef--vintage-ads-vintage-poster.jpg)

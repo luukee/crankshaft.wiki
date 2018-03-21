@@ -1,4 +1,4 @@
-Welcome to the crankshaft wiki!
+Welcome to the Crankshaft wiki and Moodboard! This is where we can get the conversation going and trade thoughts.
 
 Reference sites:
 http://thelabnyc.com/ - simplicity and content
@@ -8,12 +8,6 @@ http://conill.com/ - like the simplicity. Not sure about the parallax thing
 http://www.daviselen.com/ - the way the work is displayed on the landing page
 
 http://www.wearesaatchi.com/
-
-Hi Kevin, I'd love to hear of your thoughts on the below sites & images. If you could add to this page by selecting 
-
-This site is far beyond what you'd want in animation or parallax, but the use of imagery in asymmetrical and offset fashion is something I'd like you to see. [tram-house.com](http://tram-house.com/)
-
-Interesting menu style for [this site](http://whatsintheoldbox.com/index.html).
 
 ## Classic & Retro
 * Crankshaft: automotive background, 1/2 lounge, 1/2 light tables, vintage signs, car distressed look, the feeling of being in a garage.
@@ -31,7 +25,13 @@ Interesting menu style for [this site](http://whatsintheoldbox.com/index.html).
 
 _72 and Sunny_, _ratfink.com_, _https://www.juxtapoz.com/_
 
+***
 
+Hi Kevin, I'd love to hear of your thoughts on the below sites & images. If you could jot down some notes in an email or if you can see the edit button
+
+This site is far beyond what you'd want in animation or parallax, but the use of imagery in asymmetrical and offset fashion is something I'd like you to see. [tram-house.com](http://tram-house.com/)
+
+Interesting menu style for [this site](http://whatsintheoldbox.com/index.html).
 
 ### Background pattern on this image
 ![Background](https://thumb1.shutterstock.com/display_pic_with_logo/2102624/251430670/stock-vector-vintage-garage-retro-poster-251430670.jpg)

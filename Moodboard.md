@@ -9,7 +9,7 @@ I'd love to hear of your thoughts on the below sites & images. If you could jot 
 
 * Interesting menu style for [this site](http://whatsintheoldbox.com/index.html). A big menu like this for Crankshaft?
 
-### Background pattern on this image
+### Background pattern on this image? 
 ![Background](https://thumb1.shutterstock.com/display_pic_with_logo/2102624/251430670/stock-vector-vintage-garage-retro-poster-251430670.jpg)
 
 ### The outer border/distress on the below image for an outer edge of the site?

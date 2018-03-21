@@ -27,7 +27,8 @@ _72 and Sunny_, _ratfink.com_, _https://www.juxtapoz.com/_
 
 ***
 
-Hi Kevin, I'd love to hear of your thoughts on the below sites & images. If you could jot down some notes in an email or if you can see the edit button
+## Hi Kevin,  
+I'd love to hear of your thoughts on the below sites & images. If you could jot down some notes in an email or if you can see the edit button on this page you can add text directly to the document! Thanks for looking over it.
 
 This site is far beyond what you'd want in animation or parallax, but the use of imagery in asymmetrical and offset fashion is something I'd like you to see. [tram-house.com](http://tram-house.com/)
 

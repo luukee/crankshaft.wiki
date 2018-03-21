@@ -23,5 +23,8 @@ http://www.wearesaatchi.com/
 
 _72 and Sunny_, _ratfink.com_, _https://www.juxtapoz.com/_
 
-#### Background pattern on this image
+###### Background pattern on this image
 ![Background](https://thumb1.shutterstock.com/display_pic_with_logo/2102624/251430670/stock-vector-vintage-garage-retro-poster-251430670.jpg)
+
+###### The border on the below image for a distressed outer edge of the site.
+![Distressed Edge](https://i.pinimg.com/originals/7d/42/ed/7d42ed89247adca082e928342d293072.jpg)

@@ -34,8 +34,4 @@ _72 and Sunny_, _ratfink.com_, _https://www.juxtapoz.com/_
 ###### Kevin, does this image's vintage style appeal to you?
 ![You like?](https://i.pinimg.com/736x/7b/f6/b0/7bf6b0987a35027c1c59b481a599b8ef--vintage-ads-vintage-poster.jpg)
 
-![Vintage Signage](https://thumb7.shutterstock.com/display_pic_with_logo/945577/652205509/stock-vector-vintage-transportation-signs-collection-for-car-service-auto-parts-car-wash-gas-station-garage-652205509.jpg)
 
-![Vintage Sign](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAeio2VPC2aUvnuI3pU-sxyXDsNjVqf2SAKdmXex7Rhh0PTq7Usw)
-
-![Vintage Sign](http://vintagegaragesigns.com/images/prods/21760.jpg)

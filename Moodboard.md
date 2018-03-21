@@ -21,4 +21,4 @@ http://www.wearesaatchi.com/
 * artifactcoffee.com a fav (of vintage sites sent)
 * yes: full width
 
-_72 and Sunny_, _ratfink.com_, _juxapposed.com_
+_72 and Sunny_, _ratfink.com_, _https://www.juxtapoz.com/_
